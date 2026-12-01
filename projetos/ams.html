@@ -1,0 +1,1048 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AMS | Estudo de Caso — Júlia Alves</title>
+
+    <meta name="author" content="Júlia Alves">
+    <meta name="description" content="Estudo de caso técnico do Atlas Management System: gestão empresarial, arquitetura de software, segurança e integração documental.">
+    <meta name="theme-color" content="#080808">
+
+    <link rel="canonical" href="https://juliaalves-dev.github.io/projetos/ams.html">
+    <link rel="icon" type="image/png" href="../assets/images/monograma.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+
+    <script src="../assets/js/main.js" defer></script>
+
+    <link rel="stylesheet" href="../assets/css/ams.css">
+    <script src="../assets/js/ams.js" defer></script>
+</head>
+
+<body class="ams-page">
+
+    <a class="skip-link" href="#inicio">
+        Ir para o conteúdo
+    </a>
+
+    <header class="header">
+        <nav class="navbar container" aria-label="Navegação principal">
+
+            <a href="../index.html" class="brand" aria-label="Voltar ao portfólio">
+                <img src="../assets/images/monograma.png"
+                     alt="Monograma JA"
+                     width="58"
+                     height="58">
+            </a>
+
+            <button class="menu-toggle"
+                    type="button"
+                    aria-label="Abrir menu"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-links" id="nav-links">
+                <a href="../index.html">Início</a>
+                <a href="#visao-geral">Visão geral</a>
+                <a href="#galeria">Interfaces</a>
+                <a href="#arquitetura">Arquitetura</a>
+                <a href="#seguranca">Segurança</a>
+                <a href="#integracao">Integrações</a>
+                <a href="../index.html#contato" class="nav-contact">Contato</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- 01. HERO -->
+
+        <section id="inicio" class="ams-hero">
+            <div class="ams-container">
+
+                <div class="ams-breadcrumb">
+                    <a href="../index.html">Portfólio</a>
+                    <span aria-hidden="true">/</span>
+                    <a href="../index.html#projetos">Projetos</a>
+                    <span aria-hidden="true">/</span>
+                    <span>AMS</span>
+                </div>
+
+                <span class="ams-label">
+                    Featured project / Technical case study
+                </span>
+
+                <h1>
+                    Atlas Management<br>
+                    System.
+                </h1>
+
+                <p class="ams-intro">
+                    Plataforma de gestão empresarial desenvolvida
+                    para centralizar processos migratórios,
+                    informações cadastrais, documentação,
+                    atividades e fluxos operacionais.
+                </p>
+
+                <div class="ams-status">
+                    Em desenvolvimento contínuo
+                </div>
+
+                <div class="ams-tags">
+                    <span>Next.js</span>
+                    <span>Supabase</span>
+                    <span>PostgreSQL</span>
+                    <span>Google Drive</span>
+                    <span>SQL</span>
+                    <span>RLS</span>
+                </div>
+
+                <div class="ams-browser">
+                    <div class="ams-browser-bar">
+                        <i></i>
+                        <i></i>
+                        <i></i>
+                        <span>AMS / DASHBOARD</span>
+                    </div>
+
+                    <img src="../assets/images/ams/dashboard.webp"
+                         alt="Representação demonstrativa do dashboard do Atlas Management System"
+                         fetchpriority="high">
+                </div>
+
+                <div class="ams-facts">
+
+                    <div class="ams-fact">
+                        <span>Categoria</span>
+                        <strong>Software empresarial</strong>
+                    </div>
+
+                    <div class="ams-fact">
+                        <span>Desenvolvimento</span>
+                        <strong>Júlia Alves</strong>
+                    </div>
+
+                    <div class="ams-fact">
+                        <span>Período</span>
+                        <strong>2026 — Atual</strong>
+                    </div>
+
+                    <div class="ams-fact">
+                        <span>Modelo de acesso</span>
+                        <strong>Privado e restrito</strong>
+                    </div>
+
+                </div>
+
+                <aside class="ams-note">
+                    <strong>Apresentação demonstrativa</strong>
+                    <p>
+                        Atlas Migration é uma identidade fictícia
+                        utilizada para apresentar um projeto
+                        corporativo real. As imagens são
+                        representações demonstrativas com dados
+                        fictícios e podem apresentar diferenças
+                        em relação à interface de produção.
+                    </p>
+                </aside>
+
+            </div>
+        </section>
+
+        <!-- 02. CONTEXT -->
+
+        <section id="visao-geral" class="ams-section">
+            <div class="ams-container">
+
+                <div class="ams-heading">
+                    <span class="ams-label">01 / Project overview</span>
+                    <h2>Contexto e problemática.</h2>
+                </div>
+
+                <div class="ams-copy">
+                    <p>
+                        O projeto surgiu da necessidade de organizar
+                        a operação de uma empresa especializada
+                        em assessoria migratória internacional.
+                    </p>
+
+                    <p>
+                        O fluxo de trabalho envolve informações
+                        cadastrais, documentos, diferentes
+                        modalidades de processos, prazos e
+                        acompanhamento de atividades.
+                    </p>
+
+                    <p>
+                        A solução foi estruturada para concentrar
+                        essas informações em um ambiente
+                        administrativo integrado, com organização
+                        padronizada e controle de acesso.
+                    </p>
+                </div>
+
+                <div class="ams-grid">
+
+                    <article class="ams-card">
+                        <span>CHALLENGE 01</span>
+                        <h3>Descentralização</h3>
+                        <p>
+                            Informações distribuídas entre ferramentas,
+                            arquivos e canais de comunicação.
+                        </p>
+                    </article>
+
+                    <article class="ams-card">
+                        <span>CHALLENGE 02</span>
+                        <h3>Organização documental</h3>
+                        <p>
+                            Necessidade de relacionar documentos
+                            aos respectivos clientes e processos.
+                        </p>
+                    </article>
+
+                    <article class="ams-card">
+                        <span>CHALLENGE 03</span>
+                        <h3>Controle operacional</h3>
+                        <p>
+                            Acompanhamento de etapas, pendências,
+                            responsabilidades e atividades.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 03. GALLERY -->
+
+        <section id="galeria" class="ams-section">
+            <div class="ams-container">
+
+                <div class="ams-heading">
+                    <span class="ams-label">02 / Product interface</span>
+                    <h2>Interfaces do sistema.</h2>
+                    <p>
+                        Galeria demonstrativa dos principais
+                        ambientes administrativos do projeto.
+                        Clique nas imagens para ampliá-las.
+                    </p>
+                </div>
+
+                <div class="ams-gallery">
+
+                    <figure class="ams-gallery-item ams-gallery-featured">
+
+                        <button class="ams-image-button"
+                                type="button"
+                                data-title="Dashboard operacional"
+                                aria-label="Ampliar dashboard operacional">
+
+                            <img src="../assets/images/ams/dashboard.webp"
+                                 alt="Dashboard demonstrativo do AMS"
+                                 loading="lazy">
+
+                            <span class="ams-zoom">Ampliar +</span>
+                        </button>
+
+                        <figcaption>
+                            <span>01 / DASHBOARD</span>
+                            <h3>Visão geral operacional</h3>
+                            <p>
+                                Apresentação centralizada de processos,
+                                indicadores, atividades e pendências.
+                            </p>
+                        </figcaption>
+
+                    </figure>
+
+                    <figure class="ams-gallery-item">
+
+                        <button class="ams-image-button"
+                                type="button"
+                                data-title="Autenticação"
+                                aria-label="Ampliar tela de autenticação">
+
+                            <img src="../assets/images/ams/login.webp"
+                                 alt="Tela demonstrativa de autenticação"
+                                 loading="lazy">
+
+                            <span class="ams-zoom">Ampliar +</span>
+                        </button>
+
+                        <figcaption>
+                            <span>02 / AUTHENTICATION</span>
+                            <h3>Autenticação</h3>
+                            <p>
+                                Interface de acesso restrito
+                                ao ambiente administrativo.
+                            </p>
+                        </figcaption>
+
+                    </figure>
+
+                    <figure class="ams-gallery-item">
+
+                        <button class="ams-image-button"
+                                type="button"
+                                data-title="Gestão de processos"
+                                aria-label="Ampliar gestão de processos">
+
+                            <img src="../assets/images/ams/processos.webp"
+                                 alt="Interface demonstrativa de gestão de processos"
+                                 loading="lazy">
+
+                            <span class="ams-zoom">Ampliar +</span>
+                        </button>
+
+                        <figcaption>
+                            <span>03 / PROCESS MANAGEMENT</span>
+                            <h3>Gestão de processos</h3>
+                            <p>
+                                Organização dos registros por modalidade,
+                                situação, etapa e responsabilidade.
+                            </p>
+                        </figcaption>
+
+                    </figure>
+
+                    <figure class="ams-gallery-item">
+
+                        <button class="ams-image-button"
+                                type="button"
+                                data-title="Gestão de clientes"
+                                aria-label="Ampliar gestão de clientes">
+
+                            <img src="../assets/images/ams/clientes.webp"
+                                 alt="Interface demonstrativa de cadastro de clientes"
+                                 loading="lazy">
+
+                            <span class="ams-zoom">Ampliar +</span>
+                        </button>
+
+                        <figcaption>
+                            <span>04 / CLIENT MANAGEMENT</span>
+                            <h3>Gestão de clientes</h3>
+                            <p>
+                                Cadastro, consulta e organização
+                                das informações cadastrais.
+                            </p>
+                        </figcaption>
+
+                    </figure>
+
+                    <figure class="ams-gallery-item">
+
+                        <button class="ams-image-button"
+                                type="button"
+                                data-title="Gestão documental"
+                                aria-label="Ampliar gestão documental">
+
+                            <img src="../assets/images/ams/documentos.webp"
+                                 alt="Interface demonstrativa de gestão documental"
+                                 loading="lazy">
+
+                            <span class="ams-zoom">Ampliar +</span>
+                        </button>
+
+                        <figcaption>
+                            <span>05 / DOCUMENT MANAGEMENT</span>
+                            <h3>Gestão documental</h3>
+                            <p>
+                                Organização de arquivos vinculados
+                                aos clientes e processos.
+                            </p>
+                        </figcaption>
+
+                    </figure>
+
+                    <figure class="ams-gallery-item">
+
+                        <button class="ams-image-button"
+                                type="button"
+                                data-title="Configurações administrativas"
+                                aria-label="Ampliar configurações">
+
+                            <img src="../assets/images/ams/configuracoes.webp"
+                                 alt="Interface demonstrativa de configurações"
+                                 loading="lazy">
+
+                            <span class="ams-zoom">Ampliar +</span>
+                        </button>
+
+                        <figcaption>
+                            <span>06 / SETTINGS</span>
+                            <h3>Configurações administrativas</h3>
+                            <p>
+                                Estrutura de parametrização de modalidades,
+                                etapas e modelos documentais.
+                            </p>
+                        </figcaption>
+
+                    </figure>
+
+                    <figure class="ams-gallery-item">
+
+                        <button class="ams-image-button"
+                                type="button"
+                                data-title="Integração com Google Drive"
+                                aria-label="Ampliar integração documental">
+
+                            <img src="../assets/images/ams/integracao-drive.webp"
+                                 alt="Interface demonstrativa da integração com Google Drive"
+                                 loading="lazy">
+
+                            <span class="ams-zoom">Ampliar +</span>
+                        </button>
+
+                        <figcaption>
+                            <span>07 / SYSTEM INTEGRATION</span>
+                            <h3>Integração com Google Drive</h3>
+                            <p>
+                                Ambiente de acesso à estrutura
+                                documental vinculada aos processos.
+                            </p>
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+                <p class="ams-caption">
+                    Identidade empresarial e registros fictícios.
+                    As imagens ilustram o projeto e não constituem
+                    uma demonstração funcional em tempo real.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- 04. ARCHITECTURE -->
+
+        <section id="arquitetura" class="ams-section">
+            <div class="ams-container">
+
+                <div class="ams-heading">
+                    <span class="ams-label">03 / Software architecture</span>
+                    <h2>Arquitetura de software.</h2>
+                    <p>
+                        Representação conceitual das principais
+                        tecnologias e camadas da aplicação.
+                    </p>
+                </div>
+
+                <div class="ams-architecture">
+
+                    <div class="ams-node">
+                        <span>ACCESS LAYER</span>
+                        <strong>Usuários autorizados</strong>
+                        <p>Acesso ao ambiente administrativo</p>
+                    </div>
+
+                    <div class="ams-arrow" aria-hidden="true">↓</div>
+
+                    <div class="ams-node">
+                        <span>APPLICATION LAYER</span>
+                        <strong>Next.js</strong>
+                        <p>Interface web e lógica da aplicação</p>
+                    </div>
+
+                    <div class="ams-arrow" aria-hidden="true">↓</div>
+
+                    <div class="ams-branches">
+
+                        <div class="ams-branch">
+
+                            <div class="ams-node">
+                                <span>BACKEND SERVICES</span>
+                                <strong>Supabase</strong>
+                                <p>Autenticação e acesso aos dados</p>
+                            </div>
+
+                            <div class="ams-arrow" aria-hidden="true">↓</div>
+
+                            <div class="ams-node">
+                                <span>DATA LAYER</span>
+                                <strong>PostgreSQL</strong>
+                                <p>
+                                    Dados relacionais, funções SQL,
+                                    triggers e políticas RLS
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <div class="ams-branch">
+
+                            <div class="ams-node">
+                                <span>INTEGRATION LAYER</span>
+                                <strong>Google Drive</strong>
+                                <p>Integração com serviço documental</p>
+                            </div>
+
+                            <div class="ams-arrow" aria-hidden="true">↓</div>
+
+                            <div class="ams-node">
+                                <span>DOCUMENT STORAGE</span>
+                                <strong>Arquivos e pastas</strong>
+                                <p>Organização e armazenamento documental</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <p class="ams-caption">
+                    Diagrama conceitual. Configurações internas,
+                    credenciais e detalhes sensíveis foram omitidos.
+                </p>
+
+                <div class="ams-grid">
+
+                    <article class="ams-card">
+                        <span>FRONT-END</span>
+                        <h3>Next.js</h3>
+                        <p>
+                            Estruturação de rotas, componentes,
+                            interfaces e lógica da aplicação.
+                        </p>
+                    </article>
+
+                    <article class="ams-card">
+                        <span>BACKEND</span>
+                        <h3>Supabase</h3>
+                        <p>
+                            Serviços de autenticação, gerenciamento
+                            de dados e controle de acesso.
+                        </p>
+                    </article>
+
+                    <article class="ams-card">
+                        <span>DATABASE</span>
+                        <h3>PostgreSQL</h3>
+                        <p>
+                            Modelagem relacional, funções SQL,
+                            validações e integridade dos registros.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 05. FEATURES -->
+
+        <section id="funcionalidades" class="ams-section">
+            <div class="ams-container">
+
+                <div class="ams-heading">
+                    <span class="ams-label">04 / Functional scope</span>
+                    <h2>Escopo funcional.</h2>
+                    <p>
+                        Principais módulos do projeto, incluindo
+                        recursos em desenvolvimento e aprimoramento.
+                    </p>
+                </div>
+
+                <div class="ams-list">
+
+                    <article class="ams-list-item">
+                        <span class="ams-list-number">01</span>
+                        <div>
+                            <h3>Gestão cadastral</h3>
+                            <p>
+                                Cadastro e consulta de clientes,
+                                informações de contato e registros
+                                relacionados à operação.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="ams-list-item">
+                        <span class="ams-list-number">02</span>
+                        <div>
+                            <h3>Gestão de processos</h3>
+                            <p>
+                                Relacionamento entre clientes e processos,
+                                com organização por modalidade,
+                                situação e etapa operacional.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="ams-list-item">
+                        <span class="ams-list-number">03</span>
+                        <div>
+                            <h3>Gestão documental</h3>
+                            <p>
+                                Estruturação de documentos por cliente
+                                e processo, associada ao ambiente
+                                de armazenamento.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="ams-list-item">
+                        <span class="ams-list-number">04</span>
+                        <div>
+                            <h3>Parametrização de fluxos</h3>
+                            <p>
+                                Configuração de modalidades, etapas,
+                                modelos de checklist e requisitos
+                                operacionais.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="ams-list-item">
+                        <span class="ams-list-number">05</span>
+                        <div>
+                            <h3>Atividades e prazos</h3>
+                            <p>
+                                Estrutura destinada à organização
+                                de tarefas, compromissos,
+                                responsabilidades e pendências.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="ams-list-item">
+                        <span class="ams-list-number">06</span>
+                        <div>
+                            <h3>Informações gerenciais</h3>
+                            <p>
+                                Consolidação de informações operacionais
+                                e evolução de recursos de acompanhamento
+                                administrativo.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 06. SECURITY -->
+
+        <section id="seguranca" class="ams-section">
+            <div class="ams-container">
+
+                <div class="ams-heading">
+                    <span class="ams-label">05 / Security & data integrity</span>
+                    <h2>Segurança e integridade.</h2>
+                    <p>
+                        Proteção das informações como requisito
+                        estrutural do desenvolvimento.
+                    </p>
+                </div>
+
+                <div class="ams-grid">
+
+                    <article class="ams-card">
+                        <span>AUTHENTICATION</span>
+                        <h3>Autenticação</h3>
+                        <p>
+                            Controle de entrada no ambiente
+                            administrativo por usuários autenticados.
+                        </p>
+                    </article>
+
+                    <article class="ams-card">
+                        <span>AUTHORIZATION</span>
+                        <h3>Permissões de acesso</h3>
+                        <p>
+                            Restrição de operações conforme
+                            os perfis autorizados.
+                        </p>
+                    </article>
+
+                    <article class="ams-card">
+                        <span>ROW LEVEL SECURITY</span>
+                        <h3>Políticas RLS</h3>
+                        <p>
+                            Controle de acesso aos registros
+                            diretamente na camada de dados.
+                        </p>
+                    </article>
+
+                    <article class="ams-card">
+                        <span>VALIDATION</span>
+                        <h3>Validação cadastral</h3>
+                        <p>
+                            Regras de validação para documentos,
+                            datas e informações de contato.
+                        </p>
+                    </article>
+
+                    <article class="ams-card">
+                        <span>NORMALIZATION</span>
+                        <h3>Normalização</h3>
+                        <p>
+                            Padronização de identificadores,
+                            telefones e endereços eletrônicos.
+                        </p>
+                    </article>
+
+                    <article class="ams-card">
+                        <span>DATABASE LOGIC</span>
+                        <h3>Funções e triggers</h3>
+                        <p>
+                            Utilização de recursos do PostgreSQL
+                            para apoiar a consistência dos registros.
+                        </p>
+                    </article>
+
+                </div>
+
+                <aside class="ams-note">
+                    <strong>Proteção das informações</strong>
+                    <p>
+                        O portfólio não disponibiliza credenciais,
+                        código-fonte privado, registros de produção,
+                        documentos pessoais ou acesso ao sistema
+                        corporativo original.
+                    </p>
+                </aside>
+
+            </div>
+        </section>
+
+        <!-- 07. INTEGRATION -->
+
+        <section id="integracao" class="ams-section">
+            <div class="ams-container">
+
+                <div class="ams-heading">
+                    <span class="ams-label">06 / System integration</span>
+                    <h2>Integração documental.</h2>
+                </div>
+
+                <div class="ams-copy">
+                    <p>
+                        A integração com o Google Drive conecta
+                        a aplicação de gestão à estrutura de
+                        armazenamento documental da operação.
+                    </p>
+
+                    <p>
+                        O desenvolvimento considera a organização
+                        dos arquivos vinculados aos processos,
+                        a continuidade operacional e a preservação
+                        do acervo documental anterior.
+                    </p>
+                </div>
+
+                <div class="ams-architecture">
+
+                    <div class="ams-node">
+                        <span>APPLICATION</span>
+                        <strong>Atlas Management System</strong>
+                        <p>Gestão de clientes e processos</p>
+                    </div>
+
+                    <div class="ams-arrow" aria-hidden="true">↕</div>
+
+                    <div class="ams-node">
+                        <span>INTEGRATION</span>
+                        <strong>Camada de integração</strong>
+                        <p>Comunicação entre aplicação e armazenamento</p>
+                    </div>
+
+                    <div class="ams-arrow" aria-hidden="true">↕</div>
+
+                    <div class="ams-node">
+                        <span>DOCUMENT SERVICES</span>
+                        <strong>Google Drive</strong>
+                        <p>Estrutura de arquivos e pastas</p>
+                    </div>
+
+                </div>
+
+                <div class="ams-grid">
+
+                    <article class="ams-card">
+                        <span>01 / CENTRALIZATION</span>
+                        <h3>Centralização</h3>
+                        <p>
+                            Aplicação como ambiente principal
+                            de gestão operacional.
+                        </p>
+                    </article>
+
+                    <article class="ams-card">
+                        <span>02 / ORGANIZATION</span>
+                        <h3>Organização</h3>
+                        <p>
+                            Vinculação da estrutura documental
+                            aos registros do sistema.
+                        </p>
+                    </article>
+
+                    <article class="ams-card">
+                        <span>03 / CONTINUITY</span>
+                        <h3>Continuidade</h3>
+                        <p>
+                            Preservação dos documentos existentes
+                            durante a integração.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 08. ENGINEERING -->
+
+        <section id="desafios" class="ams-section">
+            <div class="ams-container">
+
+                <div class="ams-heading">
+                    <span class="ams-label">07 / Engineering decisions</span>
+                    <h2>Decisões de desenvolvimento.</h2>
+                </div>
+
+                <div class="ams-list">
+
+                    <article class="ams-list-item">
+                        <span class="ams-list-number">01</span>
+                        <div>
+                            <h3>Modelagem relacional</h3>
+                            <p>
+                                Estruturação das entidades e seus
+                                relacionamentos para representar
+                                a operação empresarial.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="ams-list-item">
+                        <span class="ams-list-number">02</span>
+                        <div>
+                            <h3>Segurança na camada de dados</h3>
+                            <p>
+                                Configuração de políticas de acesso
+                                para restringir operações realizadas
+                                por usuários não autorizados.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="ams-list-item">
+                        <span class="ams-list-number">03</span>
+                        <div>
+                            <h3>Integridade cadastral</h3>
+                            <p>
+                                Definição de regras de normalização
+                                e validação para reduzir inconsistências
+                                nas informações armazenadas.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="ams-list-item">
+                        <span class="ams-list-number">04</span>
+                        <div>
+                            <h3>Integração entre plataformas</h3>
+                            <p>
+                                Conexão da aplicação com a estrutura
+                                documental existente, considerando
+                                a continuidade da operação.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 09. ROADMAP -->
+
+        <section id="evolucao" class="ams-section">
+            <div class="ams-container">
+
+                <div class="ams-heading">
+                    <span class="ams-label">08 / Project roadmap</span>
+                    <h2>Evolução do projeto.</h2>
+                    <p>
+                        Desenvolvimento incremental, orientado
+                        às necessidades da operação.
+                    </p>
+                </div>
+
+                <div class="ams-roadmap">
+
+                    <article>
+                        <span>FASE 01</span>
+                        <h3>Levantamento de requisitos</h3>
+                        <p>
+                            Identificação das necessidades e
+                            estruturação do escopo funcional.
+                        </p>
+                    </article>
+
+                    <article>
+                        <span>FASE 02</span>
+                        <h3>Banco de dados e segurança</h3>
+                        <p>
+                            Modelagem relacional, validações,
+                            autenticação e políticas de acesso.
+                        </p>
+                    </article>
+
+                    <article>
+                        <span>FASE 03</span>
+                        <h3>Interface administrativa</h3>
+                        <p>
+                            Desenvolvimento das interfaces
+                            e dos módulos operacionais.
+                        </p>
+                    </article>
+
+                    <article>
+                        <span>FASE 04</span>
+                        <h3>Integração documental</h3>
+                        <p>
+                            Conexão com o ambiente de armazenamento
+                            e organização da estrutura de arquivos.
+                        </p>
+                    </article>
+
+                    <article>
+                        <span>FASE 05 / EVOLUÇÃO CONTÍNUA</span>
+                        <h3>Consolidação e aprimoramento</h3>
+                        <p>
+                            Testes, revisão de segurança, melhorias
+                            de usabilidade e expansão funcional.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. FINAL -->
+
+        <section id="contato" class="ams-final">
+            <div class="ams-container">
+
+                <span class="ams-label">End of case study</span>
+
+                <h2>Engenharia aplicada<br>à operação empresarial.</h2>
+
+                <p>
+                    Projeto que reúne desenvolvimento web,
+                    modelagem de dados, segurança da informação
+                    e integração de sistemas em um contexto
+                    empresarial real.
+                </p>
+
+                <div class="ams-actions">
+
+                    <a href="../index.html#projetos" class="ams-button">
+                        Voltar ao portfólio
+                    </a>
+
+                    <a href="https://github.com/juliaalves-dev"
+                       class="ams-button ams-button-outline"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GitHub
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- IMAGE LIGHTBOX -->
+
+    <dialog id="ams-lightbox"
+            class="ams-lightbox"
+            aria-labelledby="ams-lightbox-title">
+
+        <div class="ams-lightbox-header">
+
+            <strong id="ams-lightbox-title">
+                Interface do sistema
+            </strong>
+
+            <button type="button"
+                    class="ams-close"
+                    id="ams-close"
+                    aria-label="Fechar imagem">
+                Fechar ×
+            </button>
+
+        </div>
+
+        <img id="ams-lightbox-image"
+             alt="Interface ampliada">
+
+        <div class="ams-lightbox-controls">
+
+            <button type="button" id="ams-previous">
+                ← Anterior
+            </button>
+
+            <span id="ams-image-counter" aria-live="polite">
+                1 / 7
+            </span>
+
+            <button type="button" id="ams-next">
+                Próxima →
+            </button>
+
+        </div>
+
+    </dialog>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <img src="../assets/images/monograma.png"
+                 alt="Monograma JA"
+                 width="45"
+                 height="45"
+                 loading="lazy">
+
+            <div>
+                <span>JÚLIA ALVES</span>
+                <small>SOFTWARE DEVELOPMENT</small>
+            </div>
+
+            <p>
+                © <span id="current-year">2026</span>
+                Júlia Alves. Todos os direitos reservados.
+            </p>
+
+            <a href="#inicio" class="back-to-top">
+                Voltar ao topo ↑
+            </a>
+
+        </div>
+    </footer>
+
+    <!-- GALLERY SCRIPT -->
+
+    
+
+</body>
+</html>
